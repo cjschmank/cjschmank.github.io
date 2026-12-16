@@ -91,11 +91,11 @@ work:
     date_end: ''
     summary: |
       Currently teaching: 
-      - Applied Univariate Statistics (PSY 5790) 
-      - Applied Multivariate Statistics (PSY 6500) 
-      - Psychometric Theory (PSY 5090)
-      - Applications of Research Methods and Statistics (PSY 4060/4840; Capstone Course)
-      - Cognitive Psychology (PSY 3210)
+      - Applied Univariate Statistics (PSY 5790: F23; F24; F25; F26) 
+      - Applied Multivariate Statistics (PSY 6500: S24; S25; S26; S27) 
+      - Psychometric Theory (PSY 5090: S24; S25; S26; S27)
+      - Applications of Research Methods and Statistics (PSY 4060/4840: Capstone Course F25/S26; F26/S27)
+      - Cognitive Psychology (PSY 3210: F23; S24; F24; S25)
   - position: Statistics Consultant
     company_name: Saint Louis University
     company_url: 'https://www.slu.edu/arts-and-sciences/psychology/faculty/christopher-schmank.php'
@@ -103,7 +103,7 @@ work:
     date_start: 2023-07-16
     date_end: 
     summary: |
-      Working with faculty, graduate, and undergraduate students on their research methods and statistics related questions! 
+      Working with Psychology faculty, graduate students, and undergraduates on questions related to research methods and statistics! 
       - Schedule a meeting with me ([Click here](https://www.calendly.com/christopher-j-schmank/))
   - position: User Experience Researcher/Consultant
     company_name: Self-Employed
@@ -115,6 +115,33 @@ work:
       Worked as UX researcher/consultant for Hit Point Studios, Here.LA, and Reality Smash during completion of doctoral program. Completed a UX Research internship beginning in mid-2019 at Hit Point Studios.
 
       Check out my UX portfolio here: https://cjschmank.github.io/UXR-Portfolio/
+
+# Awards.
+#   Add/remove as many awards below as you like.
+#   Only `title`, `awarder`, and `date` are required.
+#   Begin multi-line `summary` with YAML's `|` or `|2-` multi-line prefix and indent 2 spaces below.
+awards:
+  - title: Nominated for Donald G. Brennan Award for Excellence in Graduate Mentoring
+    url: https://www.slu.edu/arts-and-sciences/faculty-staff-awards.php
+    date: '2025-12-29'
+    awarder: Saint Louis University College of Arts and Sciences
+    icon: hero/academic-cap
+    summary: |
+      Nominated internally by a graduate student for mentoring excellence in my role as Assistant Professor and Statistics Consultant for the Department of Psychology. 
+  - title: Stuart Oskamp Student Fellowship Award
+    url: https://www.cgu.edu/fellowships/endowed-fellowships/
+    date: '2020-01-17'
+    awarder: CGU Division of Beahvioral and Operational Sciences
+    icon: hero/trophy
+    summary: |
+      Awarded by the generosity of CGU emeritus faculty member Stuart Oskamp to assist exemplary students in Psychology.
+  - title: 2018-2019 BLAIS Challenge Award 
+    url: https://my.cgu.edu/research/call-for-proposals/
+    date: '2019-08-13'
+    awarder: CGU Faculty Research Committee
+    icon: hero/currency-dollar
+    summary: |
+      $23,333 grant for research investigating rational thinking and intelligence in younger and older adults --- proposal submitted by Dr. Andrew Conway and Dr. Lise Abrams.
 
 # Skills
 # Add your own SVG icons to `assets/media/icons/`
@@ -172,43 +199,8 @@ languages:
   - name: French
     percent: 10
 
-# Awards.
-#   Add/remove as many awards below as you like.
-#   Only `title`, `awarder`, and `date` are required.
-#   Begin multi-line `summary` with YAML's `|` or `|2-` multi-line prefix and indent 2 spaces below.
-awards:
-  - title: Nominated for Donald G. Brennan Award for Excellence in Graduate Mentoring
-    url: https://www.slu.edu/arts-and-sciences/faculty-staff-awards.php
-    date: '2025-12-29'
-    awarder: Saint Louis University College of Arts and Sciences
-    icon: hero/academic-cap
-    summary: |
-      Nominated internally by a graduate student for mentoring excellence in my role as Assistant Professor and Statistics Consultant for the Department of Psychology. 
-  - title: Stuart Oskamp Student Fellowship Award
-    url: https://www.cgu.edu/fellowships/endowed-fellowships/
-    date: '2020-01-17'
-    awarder: CGU Division of Beahvioral and Operational Sciences
-    icon: hero/trophy
-    summary: |
-      Awarded by the generosity of CGU emeritus faculty member Stuart Oskamp to assist exemplary students in Psychology.
-  - title: 2018-2019 BLAIS Challenge Award 
-    url: https://my.cgu.edu/research/call-for-proposals/
-    date: '2019-08-13'
-    awarder: CGU Faculty Research Committee
-    icon: hero/currency-dollar
-    summary: |
-      $23,333 grant for research investigating rational thinking and intelligence in younger and older adults --- proposal submitted by Dr. Andrew Conway and Dr. Lise Abrams.
 ---
 Hello! My name is Christopher J. Schmank, PhD :wave: 
-
-Since joining Saint Louis University in 2023 I have had the opportunity to teach: 
-
-- **Cognitive Psychology** (*PSY 3120*) --- Fall 2023 & 2024; Spring 2024 & 2025
-- **Applications of Research Methods and Statistics** (*Undergraduate Capstone Course: PSY 4060*) --- Fall 2025
-- **Advanced Research Methods and Statistics** (*Undergraduate Capstone Course: PSY 4840*) --- Spring 2026
-- **Psychometric Theory** (*PSY 5090*) --- Spring 2024, 2025 & 2026
-- **Applied Univariate and Bivariate Statistics** (*PSY 5790*) --- Fall 2023, 2024 & 2025
-- **Applied Multivariate and Multivariable Statistics** (*PSY 6500*) --- Spring 2024, 2025, 2026
 
 Currently enjoying the extra-curricular roles of:
 
