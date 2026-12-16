@@ -47,13 +47,13 @@ profiles:
     url: https://www.researchgate.net/profile/Christopher-Schmank-2
 
 
-interests:
-  - Regulation of Psychosocial Stress
-  - Regulation of Emotion
-  - Rationality and Cognitive Ability
-  - Language Production Errors
-  - Statistics/Statistical Modeling
-  - UX/Human Centered Design
+#interests:
+#  - Regulation of Psychosocial Stress
+#  - Regulation of Emotion
+#  - Rationality and Cognitive Ability
+#  - Language Production Errors
+#  - Statistics/Statistical Modeling
+#  - UX/Human Centered Design
 
 education:
   - area: Ph.D. Applied Cognitive Psychology
