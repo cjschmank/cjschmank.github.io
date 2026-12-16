@@ -160,7 +160,7 @@ skills:
         description: ''
         percent: ''
         icon: academicons/osf
-      - name: R Studio Enthusiast
+      - name: R Studio User
         description: ''
         percent: ''
         icon: devicon/rstudio
