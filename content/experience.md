@@ -18,16 +18,16 @@ sections:
       date_format: 'January 2006'
       # Education or Experience section first?
       is_education_first: yes
+  - block: resume-awards
+    content:
+      title: Awards & Funding
+      username: admin
   - block: resume-skills
     content:
       title: Skills & Hobbies
       username: admin
     design:
       show_skill_percentage: true
-  - block: resume-awards
-    content:
-      title: Awards & Funding
-      username: admin
   - block: resume-languages
     demo: true  # turned off
     content:

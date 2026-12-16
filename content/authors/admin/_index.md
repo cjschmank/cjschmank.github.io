@@ -202,7 +202,7 @@ languages:
 ---
 Hello! My name is Christopher J. Schmank, PhD :wave: 
 
-Currently enjoying the extra-curricular roles of:
+Outside of my postion at Saint Louis University I currently enjoy the extra-curricular roles of:
 
 - Husband & Father (:heart: Heather & Davina Norrie :heart:)
 - Cat Enthusiast (Buddy, Indi, & Bartleby)

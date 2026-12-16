@@ -35,16 +35,16 @@ sections:
         shape: rounded # Options: circle (default), square, rounded
   - block: markdown
     content:
-      title: 'Research Interests'
+      title: 'My **Primary Research Interests** include...'
       subtitle: ''
       text: |-
-        My **primary research interests** include...
+        1. What aspects of cognitive ability/psychometric intelligence overlap with rational thinking and epistemically suspect beliefs?
         
-        1. How does regulating psychosocial stress impact language production and other cognitive abilities? 
+        2. How does regulating psychosocial stress impact language production and other cognitive abilities? 
         
-        2. How does regulating emotion impact processing speed and other cognitive abilities?
+        3. How does regulating emotion impact processing speed and other cognitive abilities?
 
-        3. How does healthy cognitive aging impact the experience of psychosocial stress and/or emotional regulation AND does this change the impact on cognition?
+        4. How does healthy cognitive aging impact the experience of psychosocial stress and/or emotional regulation AND does this change the impact on cognition?
 
         A **secondary research interest** of mine is **User eXperience (UX) research, strategy, and design**!
 
