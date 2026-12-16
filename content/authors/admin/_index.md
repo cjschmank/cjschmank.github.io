@@ -152,8 +152,8 @@ skills:
         description: 'Heavily focused on quantitative data collection and analyses in Psychological Science. Extensive experience using factorial designs, tests of prediction, and latent variable/psychometric network modeling.'
         percent: ''
         icon: academicons/open-data
-      - name: Experimental/Cognitive Psychology Research Methodologies 
-        description: 'Well versed in designing research methods that assess how regulation of stress/emotion impact concurrent cognitive functioning.'
+      - name: Experimental Psychology Research Design 
+        description: 'Well versed in cognitive psychology methodologies. Primarily interested in designing experimental research to assess how regulation of stress/emotion impact concurrent cognitive functioning.'
         percent: ''
         icon: clipboard
       - name: Open Science Framework Advocate
