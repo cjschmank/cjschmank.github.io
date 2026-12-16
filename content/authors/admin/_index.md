@@ -121,7 +121,11 @@ work:
 skills:
   - name: Technical Skills
     items:
-      - name: Psychological Science Statistics & Methodology 
+      - name: Applied Statistical Analyses  
+        description: 'Early career academic focused on quantitative aspects of data collection and analyses  in Psychological Science. Extensive experience using factorial designs, tests of prediction, and latent variable/psychometric network modeling.'
+        percent: ''
+        icon: clipboard
+      - name: Experimental Psychology/Cognitive Research Methodology 
         description: ''
         percent: ''
         icon: clipboard
@@ -129,14 +133,14 @@ skills:
         description: ''
         percent: ''
         icon: devicon/rstudio
-      - name: VSCode User
-        description: ''
-        percent: ''
-        icon: devicon/Visual Studio Code
       - name: User Experience Research
         description: ''
         percent: ''
         icon: user-group
+      - name: Website Made in Visual Studio Code
+        description: ''
+        percent: ''
+        icon: devicon/vscode
   - name: Hobbies
     color: '#eeac02'
     color_border: '#f0bf23'
