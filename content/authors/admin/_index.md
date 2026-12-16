@@ -103,7 +103,7 @@ work:
     date_start: 2023-07-16
     date_end: 
     summary: |
-      Working with faculty, graduate, and undergraduate students on their research methods and statistics related questions!
+      Working with faculty, graduate, and undergraduate students on their research methods and statistics related questions! Schedule a meeting with me using my Calendly link ([Click here](https://www.calendly.com/christopher-j-schmank/))!
   - position: User Experience Researcher/Consultant
     company_name: Self-Employed
     company_url: 'https://cjschmank.github.io/UXR-Portfolio/'
@@ -122,19 +122,19 @@ skills:
     items:
       - name: Statistics Consultant
         description: ''
-        percent: 90
+        percent: ''
         icon: variable
       - name: R Studio User
         description: ''
-        percent: 90
+        percent: ''
         icon: devicon/rstudio
       - name: Psychological Methods
         description: ''
-        percent: 85
+        percent: ''
         icon: cog-6-tooth
       - name: User Experience Research
         description: ''
-        percent: 80
+        percent: ''
         icon: user-group
   - name: Hobbies
     color: '#eeac02'
