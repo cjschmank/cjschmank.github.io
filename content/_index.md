@@ -19,7 +19,7 @@ sections:
         text: Download CV
         url: uploads/resume.pdf
       headings:
-        about: 'Hello! My name is Christopher J. Schmank, PhD :wave:'
+        about: 'About Me'
         education: 'Academic Background'
         #interests: 'Research/Personal Interests'
     design:
@@ -35,7 +35,7 @@ sections:
         shape: rounded # Options: circle (default), square, rounded
   - block: markdown
     content:
-      title: 'My Primary Research Interests Include...'
+      title: 'My primary research interests include...'
       subtitle: ''
       text: |-
         1. What aspects of cognitive ability/psychometric intelligence overlap with rational thinking and epistemically suspect beliefs?

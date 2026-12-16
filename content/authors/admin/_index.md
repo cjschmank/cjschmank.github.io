@@ -149,11 +149,11 @@ skills:
   - name: Technical Skills
     items:
       - name: Applied Statistical Analyses  
-        description: 'Early career academic focused on quantitative aspects of data collection and analyses  in Psychological Science. Extensive experience using factorial designs, tests of prediction, and latent variable/psychometric network modeling.'
+        description: 'Early career academic focused on quantitative aspects of data collection and analyses in Psychological Science. Extensive experience using factorial designs, tests of prediction, and latent variable/psychometric network modeling.'
         percent: ''
-        icon: clipboard
-      - name: Experimental Psychology/Cognitive Research Methodology 
-        description: ''
+        icon: academicons/opendata
+      - name: Experimental/Cognitive Psychology Research Methodologies 
+        description: 'Well versed in designing research methods that assess how regulation of stress/emotion impact concurrent cognitive functioning.'
         percent: ''
         icon: clipboard
       - name: R Studio Advocate
@@ -200,6 +200,8 @@ languages:
     percent: 10
 
 ---
+Hello! My name is Christopher J. Schmank, PhD :wave:
+
 Outside of my postion at Saint Louis University I currently enjoy the extra-curricular roles of:
 
 - Husband & Father (:heart: Heather & Davina Norrie :heart:)
