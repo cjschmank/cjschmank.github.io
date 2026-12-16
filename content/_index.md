@@ -20,7 +20,7 @@ sections:
         url: uploads/resume.pdf
       headings:
         about: 'Welcome to my Academic Website!'
-        #education: ''
+        education: 'Academic Background'
         #interests: 'Research/Personal Interests'
     design:
       #background:
