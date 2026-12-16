@@ -120,18 +120,18 @@ work:
 skills:
   - name: Technical Skills
     items:
-      - name: Statistics Consultant
+      - name: Psychological Science Statistics & Methodology 
         description: ''
         percent: ''
-        icon: variable
-      - name: R Studio User
+        icon: clipboard
+      - name: R Studio Advocate
         description: ''
         percent: ''
         icon: devicon/rstudio
-      - name: Psychological Methods
+      - name: VSCode User
         description: ''
         percent: ''
-        icon: cog-6-tooth
+        icon: devicon/Visual Studio Code
       - name: User Experience Research
         description: ''
         percent: ''
@@ -142,19 +142,19 @@ skills:
     items:
       - name: Cat Enthusiast
         description: ''
-        percent: 90
+        percent: ''
         icon: cat
       - name: Hiking/Running
         description: ''
-        percent: 86
+        percent: ''
         icon: person-simple-walk
       - name: Sci-Fi/Horror Movies
         description: ''
-        percent: 84
+        percent: ''
         icon: video-camera
       - name: Video Games (Steam User)
         description: ''
-        percent: 75
+        percent: ''
         icon: computer-desktop
 
 languages:
