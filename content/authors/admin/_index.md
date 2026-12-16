@@ -160,7 +160,7 @@ skills:
         description: ''
         percent: ''
         icon: academicons/osf
-      - name: R Studio Advocate
+      - name: R Studio Enthusiast
         description: ''
         percent: ''
         icon: devicon/rstudio
@@ -172,7 +172,7 @@ skills:
     color: '#eeac02'
     color_border: '#f0bf23'
     items:
-      - name: Cat Enthusiast
+      - name: Cat Owner/Enthusiast
         description: ''
         percent: ''
         icon: cat
