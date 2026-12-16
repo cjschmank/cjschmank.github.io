@@ -35,7 +35,7 @@ sections:
         shape: rounded # Options: circle (default), square, rounded
   - block: markdown
     content:
-      title: 'My **Primary Research Interests** include...'
+      title: 'My Primary Research Interests Include...'
       subtitle: ''
       text: |-
         1. What aspects of cognitive ability/psychometric intelligence overlap with rational thinking and epistemically suspect beliefs?
