@@ -103,7 +103,8 @@ work:
     date_start: 2023-07-16
     date_end: 
     summary: |
-      Working with faculty, graduate, and undergraduate students on their research methods and statistics related questions! Schedule a meeting with me using my Calendly link ([Click here](https://www.calendly.com/christopher-j-schmank/))!
+      Working with faculty, graduate, and undergraduate students on their research methods and statistics related questions! 
+      - Schedule a meeting with me ([Click here](https://www.calendly.com/christopher-j-schmank/))
   - position: User Experience Researcher/Consultant
     company_name: Self-Employed
     company_url: 'https://cjschmank.github.io/UXR-Portfolio/'
