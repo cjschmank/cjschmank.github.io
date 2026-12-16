@@ -149,7 +149,7 @@ skills:
   - name: Technical Skills
     items:
       - name: Applied Statistical Analyses  
-        description: 'Early career academic focused on quantitative aspects of data collection and analyses in Psychological Science. Extensive experience using factorial designs, tests of prediction, and latent variable/psychometric network modeling.'
+        description: 'Heavily focused on quantitative data collection and analyses in Psychological Science. Extensive experience using factorial designs, tests of prediction, and latent variable/psychometric network modeling.'
         percent: ''
         icon: academicons/open-data
       - name: Experimental/Cognitive Psychology Research Methodologies 
