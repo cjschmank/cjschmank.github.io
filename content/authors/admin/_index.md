@@ -200,8 +200,6 @@ languages:
     percent: 10
 
 ---
-Hello! My name is Christopher J. Schmank, PhD :wave: 
-
 Outside of my postion at Saint Louis University I currently enjoy the extra-curricular roles of:
 
 - Husband & Father (:heart: Heather & Davina Norrie :heart:)

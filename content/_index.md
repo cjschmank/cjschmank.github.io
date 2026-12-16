@@ -19,7 +19,7 @@ sections:
         text: Download CV
         url: uploads/resume.pdf
       headings:
-        about: 'Welcome to my Academic Website!'
+        about: 'Hello! My name is Christopher J. Schmank, PhD :wave:'
         education: 'Academic Background'
         #interests: 'Research/Personal Interests'
     design:

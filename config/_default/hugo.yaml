@@ -4,7 +4,7 @@
 # This file is formatted using YAML syntax - learn more at https://learnxinyminutes.com/docs/yaml/
 
 # Website name
-title: Dr. Christopher Schmank's Academic Website
+title: Dr. Schmank's Academic Website
 # Website URL
 baseURL: ''
 
