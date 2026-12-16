@@ -20,8 +20,8 @@ sections:
         url: uploads/resume.pdf
       headings:
         about: 'Welcome to my Academic Website!'
-        education: ''
-        interests: 'Research/Personal Interests'
+        #education: ''
+        #interests: 'Research/Personal Interests'
     design:
       #background:
       #  gradient_start: '#606c38'
