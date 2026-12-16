@@ -151,7 +151,8 @@ skills:
       - name: Applied Statistical Analyses  
         description: 'Early career academic focused on quantitative aspects of data collection and analyses in Psychological Science. Extensive experience using factorial designs, tests of prediction, and latent variable/psychometric network modeling.'
         percent: ''
-        icon: academicons/opendata
+        icon: opendata
+        icon_pack: ai
       - name: Experimental/Cognitive Psychology Research Methodologies 
         description: 'Well versed in designing research methods that assess how regulation of stress/emotion impact concurrent cognitive functioning.'
         percent: ''
