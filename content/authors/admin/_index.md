@@ -159,7 +159,7 @@ skills:
       - name: Open Science Framework Advocate
         description: ''
         percent: ''
-        icon: acadmicons/osf
+        icon: academicons/osf
       - name: R Studio Advocate
         description: ''
         percent: ''
