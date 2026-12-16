@@ -156,14 +156,14 @@ skills:
         description: 'Well versed in designing research methods that assess how regulation of stress/emotion impact concurrent cognitive functioning.'
         percent: ''
         icon: clipboard
+      - name: Open Science Framework Advocate
+        description: ''
+        percent: ''
+        icon: acadmicons/osf
       - name: R Studio Advocate
         description: ''
         percent: ''
         icon: devicon/rstudio
-      - name: User Experience Research
-        description: ''
-        percent: ''
-        icon: user-group
       - name: Website Made in Visual Studio Code
         description: ''
         percent: ''
